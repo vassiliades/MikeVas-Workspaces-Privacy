@@ -4,7 +4,7 @@ title: MikeVas Workspaces Privacy Policy
 
 # MikeVas Workspaces Privacy Policy
 
-**Effective date: November 10, 2026**
+**Effective date: December 15, 2026**
 
 MikeVas Workspaces saves, organizes and restores user-selected browser Workspaces. The common MikeVas Connect runtime owns authorized shared-file access; a separate legacy Sync helper is not required by the current distribution.
 
@@ -12,7 +12,7 @@ MikeVas Workspaces saves, organizes and restores user-selected browser Workspace
 
 The add-on handles selected page URLs/titles, tab order/pinned state, group names/colors/order/collapse state, workspace names/settings and local revision metadata. This content is stored in the browser profile. Local sync baselines, identity mappings, exclusions and pending-operation recovery journals can contain before/after and shared-file snapshots needed to resolve uncertain operations.
 
-File synchronization uses the shared file explicitly chosen through Connect. Check changes and Review actions show proposed changes; Apply requires confirmation. Automatic review is not permission for automatic writes. Opening a saved Workspace loads its pages; installation/startup does not open them automatically. Local file validation/write success does not prove cloud-provider upload or receipt by another device.
+File synchronization uses the shared file explicitly chosen through Connect. After the first import or Apply, changes made on one side only (additions and edits) are synchronized automatically when the toolbar popup opens, or when the user chooses Sync all browsers in Connect. Conflicts, deletions and order changes are shown for review and need confirmation. Opening a saved Workspace loads its pages; installation/startup does not open them automatically. Local file validation/write success does not prove cloud-provider upload or receipt by another device.
 
 Users control the file location and any external cloud/share service. Those services handle workspace content under their own policies. Shared-file backups exclude browser-only unsynchronized edits and may exclude local pending journals. Uninstalling an add-on does not remove shared files, provider copies or backups. Inspect pending operations and preserve unsynchronized edits before clearing local storage. Existing locks are not removed merely because they are old.
 
